@@ -1,11 +1,11 @@
 <!-- PROJECT LOGO -->
 <br />
 <p align="center">
-  <a href="https://github.com/pengpal/ArduinoBoy">
+  <a href="https://github.com/pengpal/AKA-gameboy">
     <img src="https://raw.githubusercontent.com/othneildrew/Best-README-Template/master/images/logo.png" alt="Logo" width="80" height="80">
   </a>
 
-  <h3 align="center">ArduinoBoy 🎮
+  <h3 align="center">AKA ‘gameboy’ 🎮
 </h3>
 
   <p align="center">
@@ -14,17 +14,17 @@
     <a href="https://www.youtube.com/watch?v=eQNCPSPgyeM&list=LLOwSX5axlQ6ORKyyI-jCeLQ&index=2&t=10s"><strong>View Demonstrate Video »</strong></a>
     <br />
     <br />
-    <a href="https://github.com/pengpal/ArduinoBoy">Explore The Doc</a>
+    <a href="https://github.com/pengpal/AKA-gameboy">Explore The Doc</a>
     ·
-    <a href="https://github.com/pengpal/ArduinoBoy/issues">Report Bug</a>
+    <a href="https://github.com/pengpal/AKA-gameboy/issues">Report Bug</a>
     ·
-    <a href="https://github.com/pengpal/ArduinoBoy/issues">Request Feature</a>
+    <a href="https://github.com/pengpal/AKA-gameboy/issues">Request Feature</a>
   </p>
 </p>
 
 <!-- TABLE OF CONTENTS -->
 
-## Table of Contents 📑
+## Table of Contents
 
 - [About the Project](#about-the-project)
   - [Abstract](#Abstract)
@@ -38,66 +38,64 @@
 
 <!-- ABOUT THE PROJECT -->
 
-# About The Project 📄
+# About The Project
 
-[![Poster][poster]](https://raw.githubusercontent.com/pengpal/GoodDeal-Project/master/img/1576522078513.jpg)
+[![Poster][poster]]()
 
 ### Abstract
 
-โครงงานนี้เป็นโครงงานเกี่ยวกับการทำเครื่องเล่นเกมแบบพกพาหรือที่เรียกกันว่าเกมบอย โดยมีวัตถุประสงค์เพื่อใช้เล่นสำหรับผ่อนคลายความเครียด และฝึกทักษะการคิดวิเคราะห์และแก้ไขปัญหา โดยเทคโนโลยีที่นำมาใช้ในโครงงานนี้คือ Arduino UNO + WiFi board โดยใช้ร่วมกับโมดูลจอยสติ้กเพื่อควบคุมทิศทางในการเล่นเกม มีการใช้โมดูลจอสี TFT LCD เพื่อแสดงผลต่างๆเกี่ยวกับเกม และมีการต่อแบตเตอรี่ไว้กับตัวบอร์ดทำให้เราสามารถพกพาเครื่องเล่นเกมนี้ไปใช้งานนอกสถานที่ได้ ซึ่งเกมในเครื่องเล่นเกมของพวกเรานั้นจะพัฒนามาจากเกมงูโดยจะมีการปรับลูกเล่นต่างๆให้มีเพิ่มมากขึ้นและแตกต่างจากรูปแบบที่มีอยู่เดิม โดยเราจะนำภาษาซีมาประยุกต์ใช้ในการเขียนเกมลงในตัว Arduino board
+โครงงานนี้เป็นโครงงานเกี่ยวกับการเขียนเกมลง Microcontroller โดยมีวัตถุประสงค์เพื่อพัฒนาโค้ดเกมให้สามารถนำไปใช้งานกับ microcontroller ที่เขียนโดย arduino framework ได้ทุกตัวเพียงปรับ library ที่เกี่ยวกับการแสดงผลให้เหมาะกับหน้าจอที่ใช้นั้นๆ โดยเราทำการพัฒนาเกมบน M5stack Core ESP32 ซึ่งเป็น Microcontroller สำเร็จรูปที่ใช้งาน ESP32 ในการประมวลผลและมี module ต่างๆพร้อมใช้งาน ซึ่งเกมในเครื่องเล่นเกมของพวกเรานั้นพัฒนามาจากเกมงู โดยจะมีการปรับลูกเล่นต่างๆให้มีเพิ่มมากขึ้นและแตกต่างจากรูปแบบที่มีอยู่เดิม มีการนำภาษาซีมาประยุกต์ใช้ในการเขียนเกมลงใน Microcontroller
 
-Keywords : เครื่องเล่นเกม, เกมบอย, arduino, microcontroller
+Keywords : เครื่องเล่นเกม;เกมงู;microcontroller;arduino framework
 
 ### Objective
 
-- ใช้สำหรับผ่อนคลายความเครียด
-- ใช้ฝึกทักษะการคิดวิเคราะห์และแก้ไขปัญหา
+- พัฒนาเกมให้เล่นและแสดผลบน Microcontroller ได้
+- สร้าง Algorithm ที่สามารถนำไปปรับใช้ได้กับ Microcontrolle ที่ใช้งาน arduino framework ได้เพียงเปลี่ยน library เกี่ยวกับการแสดงผล
+- พัฒนาเกมสำหรับผ่อนคลายความเครียด ฝึกทักษะการคิดวิเคราะห์และแก้ไขปัญหา
 
 ### Built With
 
 - C language
-- Arduino UNO + WiFi board
+- M5Stack
 
 <!-- Equipment -->
 
-# Equipment 🛠️
+# Equipment
 
-- Arduino UNO+WiFi R3 ATmega328P+ESP8266 (32Mb memory)
-  เป็นบอร์ด Arduino UNO รุ่นใหม่ที่มีการรวม Wi-Fi Module เข้าไปบนบอร์ด โดยใช้ MCU เป็น ATmega328P และใช้ชิป Wi-Fi เป็น ESP8266 จาก Espressif
+- ชุดพัฒนาไมโครคอนโทรลเลอร์ ESP32 ที่มี WiFi และ บลูทูธกำลังงานต่อ หรือ BLE ในตัว มาพร้อมกับจอแสดงผล TFT LCD ขนาด 2 นิ้ว ความละเอียด 320 x 240 พิกเซล บรรจุลงในกล่องขนาด 5 x 5 เซนติเมตรที่มีฐานกล่องเป็นแม่เหล็ก มีลำโพง ปุ่มกด และแบตเตอรี่แบบประจุได้รวมถึงวงจรประจุแบตเตอรี่มาพร้อมใช้งาน
 
-- โมดูลจอสี TFT LCD 2.0 นิ้ว 176x220
-  Product Introduction
+- คุณสมบัติทางเทคนิค
 
-* Size:2.0 inch SPI serial bus
-* Resolution:176x220
-* Driving IC:ILI9225
-
-- JoyStick Shield expansion board for Arduino
-
-* จอยสติ้กสำหรับ Arduino พร้อมช่องรองรับการเชื่อมต่อแบบไร้สาย NRF24L01
+* ติดตั้งโมดูลไมโครคอนโทรลเลอร์ ESP32 ซึ่งใช้ซีพียูแกนคู่ Tensilica LX6 ความถี่ 240MHz มีหน่วยความจำ SRAM 512 กิโลไบต์ หน่วยความจำแฟลช 4 เมกะไบต์ มีวงจร WiFi 802.11 b/g/n HT40 และบลูทูธกำลังต่ำ (BLE) พร้อมติดตั้งสายอากาศ 3D ในตัว
+* มีจอแสดงผล TFT LCD สี ขนาด 2 นิ้ว ความละเอียด 320 x 240 พิกเซล
+* มีปุ่มกด 3 ปุ่ม
+* เชื่อมต่อพอร์ต USB เพื่อประจุแบตเตอรี่และอัปโหลดโค้ดผ่านไอซีแปลงสัญญาณ USB เป็น UART ของ Silicon LAB เบอร์ CP2104
+* มีแบตเตอรี่ 3.7V 150mAH แบบลิเธียมอิออนในตัว พร้อมวงจรประจุแบตเตอรี่ที่ใช้ไอซีเบอร์ IP5036 ผ่านพอร์ต USB TYPE C
+  \*พัฒนาโปรแกรมด้วย Arduino และ ESP-IDF พร้อมตัวอย่างโปรแกรมและไลบรารีสนับสนุนการทำงานจำนวนมาก
 
 <!-- Features -->
 
-# Features 🔎
+# Features
 
+- สามารถบังคับทิศทางของงูได้โดยใช้คีย์บอร์ด
 - มีการสุ่มกำแพงขึ้นมาพร้อมกับอาหาร เมื่องูกินอาหารแล้วกำแพงอันนั้นจะเปลี่ยนเป็นอาหารแทนแล้วทำการสุ่มกำแพงใหม่ขึ้นมา
-- สามารถบังคับทิศทางของงูได้โดยใช้จอยสติ้ก
 - ถ้างูชนกำแพงที่ขอบหรือกำแพงที่สุ่มมาจะถือว่าจบเกม
 - มีการนับคะแนนจากการกินอาหาร โดยกินอาหาร 1 ครั้ง เท่ากับ 10 คะแนน เมื่อจบเกมจะมีการแสดงผลคะแนนขึ้นที่หน้าจอ
 
 <!-- Flowchart -->
 
-# Flowchart ⚡
+# Flowchart
 
 <!-- Link youtube -->
 
-# Demonstrate Video 📹
+# Demonstrate Video
 
-- [ArduinoBoy](https://www.youtube.com/watch?v=3QBNH6m6Ctc&feature=youtu.be)
+- [AKA ‘gameboy’](https://www.youtube.com/watch?v=3QBNH6m6Ctc&feature=youtu.be)
 
 <!-- CONTACT -->
 
-## Contact 📍
+## Contact
 
 [@DevJubjang](https://github.com/DevJubjang)
 
@@ -107,7 +105,9 @@ Keywords : เครื่องเล่นเกม, เกมบอย, ardui
 
 [@lanzelotx](https://github.com/lanzelotx)
 
+รายงาน และ ซอร์สโค้ดนี้ เป็นส่วนหนึ่งของวิชา Computer Programming (06016315) หลักสูตรวิทยาศาสตร์บัณฑิต สาขาวิชาเทคโนโลยีสารสนเทศ ภาคเรียนที่ 2 ปีการศึกษา 2562 คณะเทคโนโลยีสารสนเทศ สถาบันเทคโนโลยีพระจอมเกล้าเจ้าคุณทหารลาดกระบัง
+
 <!-- MARKDOWN LINKS & IMAGES -->
 <!-- https://www.markdownguide.org/basic-syntax/#reference-style-links -->
 
-[poster]: https://raw.githubusercontent.com/pengpal/GoodDeal-Project/master/img/1576522078513.jpg
+[poster]:
