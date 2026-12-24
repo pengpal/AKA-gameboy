@@ -29,8 +29,8 @@ Any of these keys, or the space bar, starts the game and leaves the game over sc
 You need an M5Stack Core and [PlatformIO](https://platformio.org/).
 
 ```sh
-git clone https://github.com/pengpal/AKA-gameboy.git
-cd AKA-gameboy
+git clone https://github.com/pengpal/aka-gameboy.git
+cd aka-gameboy
 pio run --target upload
 pio device monitor
 ```
