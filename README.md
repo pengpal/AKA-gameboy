@@ -75,5 +75,4 @@ The project began as ArduinoBoy, on an Arduino Uno with a separate screen and jo
 
 <br>
 
-<a href="https://github.com/pengpal#gh-light-mode-only"><img src="https://raw.githubusercontent.com/pengpal/pengpal/main/art/headers/aka-gameboy-light.svg" alt="Back to pengpal's profile"></a>
-<a href="https://github.com/pengpal#gh-dark-mode-only"><img src="https://raw.githubusercontent.com/pengpal/pengpal/main/art/headers/aka-gameboy-dark.svg" alt="Back to pengpal's profile"></a>
+<a href="https://github.com/pengpal"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/pengpal/pengpal/main/art/headers/aka-gameboy-dark.svg"><img src="https://raw.githubusercontent.com/pengpal/pengpal/main/art/headers/aka-gameboy-light.svg" alt="Back to pengpal's profile"></picture></a>
