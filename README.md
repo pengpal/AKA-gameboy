@@ -63,7 +63,7 @@ The project began as ArduinoBoy, on an Arduino Uno with a separate screen and jo
 
 ## Team
 
-[@pengpal](https://github.com/pengpal), [@DevJubjang](https://github.com/DevJubjang), [@chayanpx](https://github.com/chayanpx), [@lanzelotx](https://github.com/lanzelotx)
+[@pengpal](https://github.com/pengpal), [@JubjangDevper](https://github.com/JubjangDevper), [@chayanpx](https://github.com/chayanpx), [@lanzelotx](https://github.com/lanzelotx)
 
 <br>
 
