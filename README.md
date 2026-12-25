@@ -1,10 +1,18 @@
+<div align="center">
+
+<img src="icon.svg" alt="" width="112">
+
 # AKA gameboy
+
+Let's enjoy a snake game on the M5Stack, a small ESP32 board with a 320 x 240 screen.
 
 `C++` `Arduino framework` `ESP32` `M5Stack` `PlatformIO`
 
-Let's enjoy a snake game on the M5Stack, a small ESP32 board with a 320 x 240 screen. The goal was game code that could move to any board on the Arduino framework by changing only the display library. Four of us built it in 2020 for a Computer Programming class at KMITL.
+</div>
 
-<img src="picture/AKA.jpg" alt="Project poster with the game rules, flowchart and screenshots" width="480">
+<p align="center"><img src="picture/AKA.jpg" alt="Project poster with the game rules, flowchart and screenshots" width="360"></p>
+
+The goal was game code that could move to any board on the Arduino framework by changing only the display library. Four of us built it in 2020 for a Computer Programming class at KMITL.
 
 ## Quick start
 
