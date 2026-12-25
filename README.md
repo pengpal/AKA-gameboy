@@ -1,15 +1,25 @@
 # AKA gameboy
 
-A snake game for the M5Stack, a small ESP32 board with a 320 x 240 screen. Four of us built it in 2020 for a Computer Programming class at KMITL.
+`C++` `Arduino framework` `ESP32` `M5Stack` `PlatformIO`
+
+Let's enjoy a snake game on the M5Stack, a small ESP32 board with a 320 x 240 screen. The goal was game code that could move to any board on the Arduino framework by changing only the display library. Four of us built it in 2020 for a Computer Programming class at KMITL.
 
 <img src="picture/AKA.jpg" alt="Project poster with the game rules, flowchart and screenshots" width="480">
 
-## How it plays
+## Quick start
 
-- Each round has one piece of food and one wall, placed at random.
-- Eating the food scores 10 points and makes the snake longer.
-- The wall then disappears, the next food appears where it stood, and a new wall shows up somewhere else.
-- Hitting the wall or the edge of the screen ends the game and shows your score.
+You need an M5Stack Core and [PlatformIO](https://platformio.org/).
+
+```sh
+git clone https://github.com/pengpal/aka-gameboy.git
+cd aka-gameboy
+pio run --target upload
+pio device monitor
+```
+
+`platformio.ini` pins an older ESP32 platform because the M5Stack library no longer compiles on the newest one.
+
+The comment at the top of `src/main.cpp` lists what you need to read the code: PlatformIO, the M5Stack library and some lofi hip hop.
 
 ## Controls
 
@@ -24,28 +34,30 @@ The snake is steered from a computer keyboard over USB, not with the buttons on 
 
 Any of these keys, or the space bar, starts the game and leaves the game over screen.
 
-## Run it
-
-You need an M5Stack Core and [PlatformIO](https://platformio.org/).
-
-```sh
-git clone https://github.com/pengpal/aka-gameboy.git
-cd aka-gameboy
-pio run --target upload
-pio device monitor
-```
-
-`platformio.ini` pins an older ESP32 platform because the M5Stack library no longer compiles on the newest one.
-
-The comment at the top of `src/main.cpp` also lists lofi hip hop as a requirement for reading the code.
-
 ## How it works
 
-The screen is split into a grid of 8-pixel squares. The snake is a doubly linked list with one node per square, so growing means adding a node to the tail. The main loop switches between three modes: start screen, play and game over.
+- Each round has one piece of food and one wall, placed at random.
+- Eating the food scores 10 points and makes the snake longer. The wall disappears, the next food appears where it stood, and a new wall shows up somewhere else.
+- Hitting the wall or the edge of the screen ends the game.
+
+The screen is a grid of 40 x 30 squares, 8 pixels each. The snake is a doubly linked list with one node per square:
+
+```cpp
+struct Node
+{
+    int row;
+    int col;
+    int direction;
+    struct Node *next;
+    struct Node *prev;
+};
+```
+
+About every 150 ms, each node takes the direction of the node in front of it and moves one square. Only the head and the old tail are redrawn, so the screen never needs a full refresh during play.
+
+The main loop is a state machine with three modes: start screen, play and game over.
 
 <img src="picture/Untitled%20Diagram%20(1).jpg" alt="Flowchart of the main loop" width="420">
-
-## Why M5Stack
 
 The project began as ArduinoBoy, on an Arduino Uno with a separate screen and joystick. The Uno broke partway through, so we moved the game to the M5Stack.
 
